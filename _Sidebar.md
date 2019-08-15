@@ -1,1 +1,1 @@
-my custom sidebar!
+[[Home|Home]]
