@@ -37,11 +37,13 @@
  | create /home/pi/Prod/chaudiere |  |  | :heavy_check_mark: |  | 
  | create /home/pi/Prod/db |  |  | :heavy_check_mark: |  | 
  | create /home/pi/Prod/log |  |  | :heavy_check_mark: |  | 
- | create /home/pi/Dev/db |  |  | :heavy_check_mark: |  | 
- | create /home/pi/Dev/log |  |  | :heavy_check_mark: |  | 
+ | create /home/pi/Dev/db |  |  | -d |  | 
+ | create /home/pi/Dev/log |  |  | -d |  | 
  | clone repo in Prod/chaudiere |  |  | :heavy_check_mark: | :heavy_check_mark: | 
- | **mkvirtualenv** dev and prod (overwrite) |  |  | :heavy_check_mark: |  | 
- | install requirements.txt in both env |  |  | :heavy_check_mark: |  | 
+ | **mkvirtualenv** dev (overwrite) |  |  | -de |  | 
+ | install requirements.txt in dev env |  |  | -de |  | 
+ | **mkvirtualenv** prod (overwrite) |  |  | -e |  | 
+ | install requirements.txt in prod env |  |  | -e |  | 
  | flask_app/manage.py **create_db in both env** |  |  | :heavy_check_mark: |  | 
  | configure nginx |  |  | :heavy_check_mark: |  | 
  | configure supervisor |  |  | :heavy_check_mark: |  | 
@@ -64,12 +66,13 @@ mkdir ~/CONFIG_CHAUDIERE
 
 ## nginx
 Create a chaudiere conf file and sym link
+
 ```
-# sudo nano /etc/nginx/sites-available/chaudiere
 sudo cp ~/Prod/chaudiere/config/prod/nginx_chaudiere_conf /etc/nginx/sites-available/
 
 sudo ln -s /etc/nginx/sites-available/nginx_chaudiere_conf /etc/nginx/sites-enabled
 ```
+
 Remove the sym link to default conf file (otherwise it causes errors)
 `sudo rm /etc/nginx/sites-enabled/default`
 
