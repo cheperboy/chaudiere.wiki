@@ -44,7 +44,8 @@
  | install requirements.txt in dev env |  |  | -de |  | 
  | **mkvirtualenv** prod (overwrite) |  |  | -e |  | 
  | install requirements.txt in prod env |  |  | -e |  | 
- | flask_app/manage.py **create_db in both env** |  |  | :heavy_check_mark: |  | 
+ | flask_app/manage.py **create_db in prod env** |  |  | :heavy_check_mark: |  | 
+ | flask_app/manage.py **create_db in dev env** |  |  | -d |  | 
  | configure nginx |  |  | :heavy_check_mark: |  | 
  | configure supervisor |  |  | :heavy_check_mark: |  | 
  | configure cron (in /etc/cron.d) |  |  | :heavy_check_mark: |  | 
