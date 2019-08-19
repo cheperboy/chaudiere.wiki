@@ -7,9 +7,17 @@
 6. Secret config 
 	-  `mkdir /home/pi/CONFIG_CHAUDIERE`
 	- copy config from repo, edit, and rename (delete 'template')
-8. `. install_system.sh |& tee install_system.sh.log`
-9. `sudo /bin/bash hardware.sh`
-10. `. install_chaudiere.sh |& tee install_chaudiere.sh.log`
+8. `cd /home/pi/Dev` 
+9. `. install_system.sh |& tee install_system.sh.log`
+10. Add the folowing to ~/.bashrc (virtualenvwrapper config)
+	```
+	export WORKON_HOME=~/Envs
+	export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
+	export VIRTUALENVWRAPPER_VIRTUALENV=~/.local/usr/bin/virtualenv
+	source ~/.local/bin/virtualenvwrapper.sh
+	```
+11. `sudo /bin/bash hardware.sh |& tee hardware.sh.log`
+12. `. install_chaudiere.sh |& tee install_chaudiere.sh.log`
 
 # Edit config variable
 
