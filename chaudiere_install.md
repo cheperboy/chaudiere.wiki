@@ -19,6 +19,9 @@
 11. `sudo /bin/bash hardware.sh |& tee hardware.sh.log`
 12. `. install_chaudiere.sh |& tee install_chaudiere.sh.log`
 
+## Links
+about python3 and virtualenvwrapper see https://medium.com/@gitudaniel/installing-virtualenvwrapper-for-python3-ad3dfea7c717
+
 # Edit config variable
 
 | File | Content | Value |
