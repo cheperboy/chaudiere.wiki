@@ -111,7 +111,7 @@ Install `sudo apt-get install ufw`
 
 List rules `sudo ufw status numbered`
 
-Enable Firewall `sudo ufw enable`
+Enable Firewall `sudo ufw enable` (may break ssh connection, allow ssh rule first)
 
 Disable Firewall `sudo ufw disable`
 
