@@ -13,11 +13,12 @@
 	```
 	export WORKON_HOME=~/Envs
 	export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
-	export VIRTUALENVWRAPPER_VIRTUALENV=~/.local/usr/bin/virtualenv
-	source ~/.local/bin/virtualenvwrapper.sh
+	source /home/pi/.local/bin/virtualenvwrapper.sh
 	```
 11. `sudo /bin/bash hardware.sh |& tee hardware.sh.log`
-12. `. install_chaudiere.sh |& tee install_chaudiere.sh.log`
+12. `. install_chaudiere.sh -e |& tee install_chaudiere.sh.log`
+13. Create an admin user
+	`workon prod && python3 ~/Prod/chaudiere/flask_app/manager.py users create`
 
 ## Links
 about python3 and virtualenvwrapper see https://medium.com/@gitudaniel/installing-virtualenvwrapper-for-python3-ad3dfea7c717
