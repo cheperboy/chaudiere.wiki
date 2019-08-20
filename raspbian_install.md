@@ -100,18 +100,28 @@ workon dev
 
 ## Configure firewall
 see [tuto](https://www.tecmint.com/setup-ufw-firewall-on-ubuntu-and-debian/)
+
 **Chaudiere config**
+
 allow ssh, samba, 5007tcp
 
 **Usefull commands**
+
 Install `sudo apt-get install ufw`
+
 List rules `sudo ufw status numbered`
+
 Enable Firewall `sudo ufw enable`
+
 Disable Firewall `sudo ufw disable`
 
 **Enable by application name**
+
 `sudo ufw app list` list applications
+
 `sudo ufw allow ssh` Enable app ssh (on default port 22)
 
 **Enable a specific port**
+
 Enable tcp ssh port 2222 `sudo ufw allow 2222/tcp`
+
